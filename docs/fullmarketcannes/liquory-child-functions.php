@@ -183,6 +183,9 @@ function fmc_fr_strings() {
 			'Sale!'                                             => 'Promo !',
 			'Sale'                                              => 'Promo',
 			'Out of stock'                                      => 'Rupture de stock',
+			'In Stock'                                          => 'En stock',
+			'In stock'                                          => 'En stock',
+			'Out Of Stock'                                      => 'Rupture de stock',
 			'Share:'                                            => 'Partager :',
 			'Categories:'                                       => 'Catégories :',
 			'Category:'                                         => 'Catégorie :',
@@ -230,6 +233,8 @@ add_action( 'template_redirect', function () {
 			'"failTitle": "Sorry!"'                                               => '"failTitle": "Désolé !"',
 			'"failText": "You are not old enough to view the site ..."'          => '"failText": "Vous n\'avez pas l\'âge requis pour accéder au site."',
 			'You&#039;re viewing:'                                                => 'Vous consultez :',
+			'</span>In Stock<'                                                    => '</span>En stock<',
+			'>In Stock<'                                                          => '>En stock<',
 			'>All category<'                                                      => '>Toutes les catégories<',
 			'>Shop By Department<'                                                => '>Nos rayons<',
 			'<span>Send your message</span>'                                      => '<span>Envoyer votre message</span>',
@@ -246,3 +251,41 @@ add_action( 'template_redirect', function () {
 		return preg_replace( '/(<div class="title">\s*)Shop By Department(\s*<\/div>)/', '$1Nos rayons$2', $html );
 	} );
 }, 0 );
+
+
+/**
+ * Menu mobile : onglet « Rayons » en tuiles visuelles, sous-menus lisibles,
+ * encart livraison en bas du tiroir. Petites retouches du menu PC.
+ */
+add_action( 'wp_head', function () {
+	?>
+	<style id="fmc-menu">
+	.liquory-mobile-nav .mobile-nav-tabs li span{font-size:15px;letter-spacing:.04em}
+	.mobile-categories-menu ul.menu{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px 0 6px}
+	.mobile-categories-menu ul.menu>li{border:0!important;margin:0}
+	.mobile-categories-menu ul.menu>li>a{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:118px;padding:12px 8px!important;background:#f7f5f2;border-radius:12px;text-align:center;font-size:14px!important;font-weight:600;line-height:1.25;color:#111!important;transition:transform .2s,box-shadow .2s}
+	.mobile-categories-menu ul.menu>li>a:active{transform:scale(.97)}
+	.mobile-categories-menu ul.menu>li>a::before{content:"";width:58px;height:58px;border-radius:50%;background:#fff center/42px no-repeat;box-shadow:0 2px 8px rgba(0,0,0,.06);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c8102e' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1.5 11h-11z'/%3E%3Cpath d='M9 8V6a3 3 0 0 1 6 0v2'/%3E%3C/svg%3E");background-size:30px}
+	.mobile-categories-menu ul.menu>li>a[href*="/produit-categorie/"]::before{background-size:42px}
+	.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/epicerie/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/11/huile-tournesol-yarden-1l-300x300.webp)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/boissons-soft/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/11/coca-cola-original-1-5l-300x300.webp)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/boissons-energisantes/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/11/red-bull-energy-drink-original-250ml-300x300.webp)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/bieres/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/09/packs-corona-300x300.png)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/champagne/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/08/Champagne-Dom-Perignon-Brut-75cl-300x300.png)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/vins/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/10/produit-7-300x300.png)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/vodka/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/07/vodka-absolute-70cl-300x300.webp)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/whiskey/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/06/jack-daniel-s-300x300.webp)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/rhums/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/10/produit-19-300x300.png)}.mobile-categories-menu ul.menu>li>a[href$="/produit-categorie/packs/"]::before{background-image:url(https://fullmarketcannes.fr/wp-content/uploads/2026/09/Formule-Jack-Coca-Whiskey-Jack-Daniels-70cl-Coca-Cola-125L-Chips-Lays-Nature-300x300.png)}
+	.mobile-categories-menu ul.menu>li:first-child{grid-column:1/-1}
+	.mobile-categories-menu ul.menu>li:first-child>a{flex-direction:row;min-height:84px;background:#c8102e;color:#fff!important;font-size:16px!important}
+	.liquory-mobile-nav .mobile-pages-menu .sub-menu a{font-size:15px!important;color:#555!important}
+	.liquory-mobile-nav .mobile-pages-menu .sub-menu{border-left:2px solid #c8102e;margin-left:4px;padding-left:12px}
+	.fmc-drawer-cta{margin:18px 0 30px;background:#0d0d0d;color:#cfcfcf;border-radius:12px;padding:16px;font-size:13px;line-height:1.45}
+	.fmc-drawer-cta strong{display:block;color:#fff;font-size:16px;margin:6px 0 2px}
+	.fmc-drawer-cta .b{display:inline-block;background:#c8102e;color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px}
+	.fmc-drawer-cta a{display:block;margin-top:10px;text-align:center;background:#c8102e;color:#fff!important;padding:11px;border-radius:6px;font-weight:700;font-size:15px;text-decoration:none}
+	</style>
+	<?php
+} );
+add_action( 'wp_footer', function () {
+	?>
+	<script>
+	(function(){var w=document.querySelector('.liquory-mobile-nav .menu-scroll-mobile');if(!w||w.querySelector('.fmc-drawer-cta'))return;
+	var d=document.createElement('div');d.className='fmc-drawer-cta';
+	d.innerHTML='<span class="b">24h/24 · 7j/7</span><strong>Livraison rapide à Cannes</strong>Courses, boissons et apéro livrés chez vous.<a href="tel:+33744470802">📞 07 44 47 08 02</a>';
+	w.appendChild(d);})();
+	</script>
+	<?php
+}, 99 );

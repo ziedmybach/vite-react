@@ -70,3 +70,21 @@ Tout le code ajouté se trouve dans `liquory-child/functions.php` (copie : `liqu
 - **Menus** :
   - nouveau menu « Catégories (mobile) » assigné à l'emplacement *vertical* : avant, l'onglet catégories mobile listait les pages Panier, Validation de commande, Wishlist… ;
   - Épicerie et Boissons énergisantes ajoutées au menu mobile.
+
+## 6. Menus, accueil, e-mails (28/11, fin de journée)
+- **Menu PC** : Accueil · Nos rayons · Épicerie ▾ · Boissons ▾ · Alcools ▾ · Packs apéro · Livraison · Contact.
+  - « Nos rayons » est un méga-menu refait (modèle Elementor 459) : 4 colonnes avec visuels (Épicerie, Boissons, Vins/bières/champagne, Spiritueux), un encart Packs apéro et un encart livraison 24h/24 avec le téléphone.
+  - Code source du méga-menu : `megamenu-nos-rayons.html`.
+- **Menu mobile** :
+  - onglets renommés « Menu » et « Rayons » ;
+  - onglet Menu hiérarchique, avec sous-menus dépliables ;
+  - onglet Rayons en tuiles avec photos ;
+  - encart « Livraison 24h/24 + téléphone » en bas du tiroir.
+- **Accueil** :
+  - la section « Offres de la semaine » devient « Nouveaux produits » (12 derniers produits) ;
+  - nouvelle section « Produits en promotion » (produits en solde) juste après ;
+  - les onglets « Nouveaux produits » affichaient les produits « en vedette » : corrigé.
+- **E-mails** :
+  - **cause des échecs** : OVH refuse les envois (« Mail quota exceeded for info@fullmarketcannes.fr: limit of 200 messages per hour »). Le site n'envoie que quelques e-mails par semaine, donc la boîte info@ est probablement utilisée ailleurs, voire piratée (spam) ;
+  - copie à naccaraali@gmail.com ajoutée sur les e-mails Nouvelle commande, Commande annulée et Commande échouée (destinataire principal : info@) ;
+  - formulaire de contact (n° 6798) corrigé : expéditeur de la démo `wordpress@dev2.wpopal.com` remplacé par info@, destinataire info@, sujet et champs en français, messages en français.
