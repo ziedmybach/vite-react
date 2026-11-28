@@ -303,3 +303,13 @@ add_action( 'template_redirect', function () {
 		exit;
 	}
 }, 1 );
+
+/**
+ * Accueil : supprime le bandeau de fil d'Ariane vide (espace blanc
+ * entre l'en-tête et le slider, sur mobile et PC).
+ */
+add_action( 'wp_head', function () {
+	if ( is_front_page() ) {
+		echo '<style id="fmc-home-gap">.home .breadcrumb-wrap{display:none!important}</style>' . "\n";
+	}
+}, 30 );

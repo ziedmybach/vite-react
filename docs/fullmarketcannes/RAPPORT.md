@@ -96,3 +96,7 @@ Tout le code ajouté se trouve dans `liquory-child/functions.php` (copie : `liqu
 - Les autres fiches proches sont des formats ou des parfums différents (Coca 33cl/50cl/1,5L, Old Nick pina colada / punch coco, Saint James blanc / ambré…) et sont conservées.
 - Aucune page boutique ou catégorie n'affichait un produit deux fois.
 - Hennessy VS retiré de la catégorie Whisky (il reste dans Cognac).
+
+## 8. Espace blanc sous l en-tête (accueil)
+- Cause : bandeau de fil d Ariane vide (`.breadcrumb-wrap`, 119 px) entre l en-tête et le slider, sur mobile et sur PC.
+- Correction : bandeau masqué sur la page d accueil uniquement (thème enfant). Les autres pages gardent leur fil d Ariane.
