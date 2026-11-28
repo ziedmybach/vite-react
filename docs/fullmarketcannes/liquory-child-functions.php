@@ -1,0 +1,121 @@
+<?php
+/**
+ * Theme functions and definitions.
+ */
+
+/* =========================================================
+ * Full Market Cannes – SEO local & performance
+ * ========================================================= */
+
+/**
+ * Précharge l'image principale du slider d'accueil (LCP) :
+ * Slider Revolution la charge en JS, ce qui retarde l'affichage.
+ */
+add_action( 'wp_head', function () {
+	if ( ! is_front_page() ) {
+		return;
+	}
+	echo '<link rel="preload" as="image" href="' . esc_url( content_url( '/uploads/2026/07/fmc-p.png' ) ) . '" fetchpriority="high">' . "\n";
+}, 1 );
+
+/**
+ * Données structurées LocalBusiness (épicerie) pour la page d'accueil,
+ * cohérentes avec la fiche Google Business Profile « FULL MARKET CANNES ».
+ */
+add_action( 'wp_head', function () {
+	if ( ! is_front_page() ) {
+		return;
+	}
+	$home   = home_url( '/' );
+	$schema = array(
+		'@context'                  => 'https://schema.org',
+		'@type'                     => array( 'GroceryStore', 'LiquorStore' ),
+		'@id'                       => $home . '#localbusiness',
+		'name'                      => 'Full Market Cannes',
+		'alternateName'             => 'FULL MARKET CANNES',
+		'description'               => 'Épicerie à Cannes ouverte 24h/24 et 7j/7 : épicerie, boissons, alcools, snacks, avec livraison rapide à Cannes et alentours.',
+		'url'                       => $home,
+		'telephone'                 => '+33744470802',
+		'email'                     => 'contact@fullmarketcannes.fr',
+		'image'                     => content_url( '/uploads/2026/07/fmc-p.png' ),
+		'logo'                      => content_url( '/uploads/2026/06/logo-full-market-cannes-300-150.png' ),
+		'priceRange'                => '€€',
+		'currenciesAccepted'        => 'EUR',
+		'paymentAccepted'           => 'Espèces, Carte bancaire',
+		'address'                   => array(
+			'@type'           => 'PostalAddress',
+			'streetAddress'   => '56 boulevard de la République',
+			'addressLocality' => 'Cannes',
+			'postalCode'      => '06400',
+			'addressRegion'   => 'Provence-Alpes-Côte d\'Azur',
+			'addressCountry'  => 'FR',
+		),
+		'openingHoursSpecification' => array(
+			array(
+				'@type'     => 'OpeningHoursSpecification',
+				'dayOfWeek' => array( 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday' ),
+				'opens'     => '00:00',
+				'closes'    => '23:59',
+			),
+		),
+		'hasMap'                    => 'https://www.google.com/maps/search/?api=1&query=FULL+MARKET+CANNES+56+boulevard+de+la+R%C3%A9publique+06400+Cannes',
+		'areaServed'                => array( 'Cannes', 'Le Cannet', 'Golfe-Juan', 'Juan-les-Pins', 'Vallauris', 'Mougins', 'Mandelieu-la-Napoule', 'Grasse', 'Mouans-Sartoux', 'Pégomas' ),
+		'parentOrganization'        => array( '@id' => $home . '#organization' ),
+		'potentialAction'           => array(
+			'@type'  => 'OrderAction',
+			'target' => home_url( '/boutique/' ),
+			'deliveryMethod' => array( 'http://purl.org/goodrelations/v1#DeliveryModeOwnFleet', 'http://purl.org/goodrelations/v1#DeliveryModePickUp' ),
+		),
+	);
+	echo '<script type="application/ld+json">' . wp_json_encode( $schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . '</script>' . "\n";
+}, 20 );
+
+/**
+ * Bloc de contenu SEO « épicerie Cannes » affiché en bas de la page d'accueil,
+ * avant le pied de page (maillage interne vers les catégories + infos locales).
+ */
+add_action( 'liquory_before_footer', function () {
+	if ( ! is_front_page() ) {
+		return;
+	}
+	$cat = function ( $slug, $label ) {
+		$term = get_term_by( 'slug', $slug, 'product_cat' );
+		if ( ! $term || is_wp_error( $term ) ) {
+			return esc_html( $label );
+		}
+		return '<a href="' . esc_url( get_term_link( $term ) ) . '">' . esc_html( $label ) . '</a>';
+	};
+	?>
+	<section class="fmc-seo" aria-labelledby="fmc-seo-title">
+		<div class="fmc-seo__inner">
+			<h2 id="fmc-seo-title">Votre épicerie à Cannes ouverte 24h/24 et 7j/7</h2>
+			<p><strong>Full Market Cannes</strong> est l'épicerie de proximité du <strong>56 boulevard de la République, à Cannes</strong>, à quelques minutes de la Croisette et de la gare. Jour et nuit, nous vous accueillons en magasin et livrons vos courses à domicile, à l'hôtel, au bureau ou sur votre bateau.</p>
+			<div class="fmc-seo__cols">
+				<div>
+					<h3>Tout le nécessaire du quotidien</h3>
+					<p>Dans notre rayon <?php echo $cat( 'epicerie', 'épicerie' ); ?>, retrouvez <?php echo $cat( 'pates-riz-farine', 'pâtes, riz et farine' ); ?>, <?php echo $cat( 'huiles', 'huiles' ); ?>, <?php echo $cat( 'pains-biscottes', 'pain de mie et biscottes' ); ?>, <?php echo $cat( 'biscuits-gateaux', 'biscuits et gâteaux' ); ?> ou encore <?php echo $cat( 'thes-cafes', 'thé et café' ); ?>. Pour vous rafraîchir : <?php echo $cat( 'eaux', 'eaux minérales' ); ?>, <?php echo $cat( 'sodas', 'sodas' ); ?>, <?php echo $cat( 'jus-boissons-aux-fruits', 'jus' ); ?>, <?php echo $cat( 'thes-glaces', 'thés glacés' ); ?> et <?php echo $cat( 'boissons-energisantes', 'Red Bull' ); ?>, sans oublier nos <?php echo $cat( 'snacks', 'snacks et confiseries' ); ?>.</p>
+				</div>
+				<div>
+					<h3>Alcools et apéritif livrés la nuit</h3>
+					<p>Une soirée qui se prolonge ? Commandez <?php echo $cat( 'champagne', 'champagne' ); ?>, <?php echo $cat( 'vins', 'vins rosés de Provence' ); ?>, <?php echo $cat( 'bieres', 'bières fraîches' ); ?>, <?php echo $cat( 'vodka', 'vodka' ); ?>, <?php echo $cat( 'whiskey', 'whisky' ); ?>, <?php echo $cat( 'rhums', 'rhum' ); ?> ou nos <?php echo $cat( 'packs', 'packs apéro' ); ?> tout prêts. Vente d'alcool réservée aux personnes majeures : une pièce d'identité peut être demandée à la livraison.</p>
+				</div>
+				<div>
+					<h3>Livraison rapide à Cannes et alentours</h3>
+					<p>Nous livrons Cannes centre, la Croisette, la République, Cannes La Bocca, Le Cannet, Golfe-Juan, Juan-les-Pins, Vallauris, Mougins, Mandelieu-la-Napoule et jusqu'à Grasse. Consultez nos <a href="<?php echo esc_url( home_url( '/conditions-de-livraison/' ) ); ?>">zones et conditions de livraison</a>, ou passez nous voir : le retrait en magasin est gratuit.</p>
+				</div>
+			</div>
+			<p class="fmc-seo__nap"><strong>Full Market Cannes</strong> · 56 boulevard de la République, 06400 Cannes · <a href="tel:+33744470802">07 44 47 08 02</a> · Ouvert 24h/24, 7j/7</p>
+		</div>
+	</section>
+	<style>
+		.fmc-seo{background:#f7f7f7;padding:56px 16px;color:#555}
+		.fmc-seo__inner{max-width:1290px;margin:0 auto}
+		.fmc-seo h2{font-size:clamp(24px,3vw,34px);margin:0 0 16px;color:#000}
+		.fmc-seo h3{font-size:19px;margin:0 0 10px;color:#000}
+		.fmc-seo p{line-height:1.7;margin:0 0 14px}
+		.fmc-seo a{color:#c8102e;text-decoration:underline}
+		.fmc-seo__cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;margin:28px 0}
+		.fmc-seo__nap{border-top:1px solid #e3e3e3;padding-top:18px;font-size:15px}
+	</style>
+	<?php
+} );
