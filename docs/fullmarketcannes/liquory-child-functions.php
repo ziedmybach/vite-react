@@ -119,3 +119,130 @@ add_action( 'liquory_before_footer', function () {
 	</style>
 	<?php
 } );
+
+/**
+ * Traduction en français des textes du thème restés en anglais
+ * (vérification d'âge, barre d'ajout au panier, connexion, recherche…).
+ */
+function fmc_fr_strings() {
+	static $map = null;
+	if ( null === $map ) {
+		$map = array(
+			'Success!'                                          => 'Bienvenue !',
+			'You are now being redirected back to the site ...' => 'Vous allez être redirigé vers le site…',
+			'You are now being redirected back to the site...'  => 'Vous allez être redirigé vers le site…',
+			'Sorry!'                                            => 'Désolé !',
+			'Sorry'                                             => 'Désolé',
+			'You are not old enough to view the site ...'       => 'Vous n\'avez pas l\'âge requis pour accéder au site.',
+			'You are not old enough to view this site...'       => 'Vous n\'avez pas l\'âge requis pour accéder au site.',
+			'You\'re viewing:'                                  => 'Vous consultez :',
+			'You&#039;re viewing:'                              => 'Vous consultez :',
+			'All category'                                      => 'Toutes les catégories',
+			'Create an Account'                                 => 'Créer un compte',
+			'Login'                                             => 'Connexion',
+			'Lost your password?'                               => 'Mot de passe oublié ?',
+			'Password'                                          => 'Mot de passe',
+			'Remember me'                                       => 'Se souvenir de moi',
+			'Sign in'                                           => 'Se connecter',
+			'Username or email'                                 => 'Identifiant ou e-mail',
+			'Username or email address'                         => 'Identifiant ou adresse e-mail',
+			'Username'                                          => 'Identifiant',
+			'Enter your password...'                            => 'Saisissez votre mot de passe…',
+			'Enter your username or email address...'           => 'Saisissez votre identifiant ou e-mail…',
+			'Search'                                            => 'Rechercher',
+			'Search for:'                                       => 'Rechercher :',
+			'Search products&hellip;'                           => 'Rechercher un produit…',
+			'Search products…'                                  => 'Rechercher un produit…',
+			'Shopping cart'                                     => 'Panier',
+			'Shopping Cart'                                     => 'Panier',
+			'Wishlist'                                          => 'Liste d\'envies',
+			'Menu'                                              => 'Menu',
+			'Top'                                               => 'Haut',
+			'close'                                             => 'fermer',
+			'Close'                                             => 'Fermer',
+			'New!'                                              => 'Nouveau !',
+			'Next'                                              => 'Suivant',
+			'Prev'                                              => 'Précédent',
+			'Quantity'                                          => 'Quantité',
+			'Related products'                                  => 'Produits similaires',
+			'Description'                                       => 'Description',
+			'Filter'                                            => 'Filtrer',
+			'Home Page'                                         => 'Accueil',
+			'Your rating'                                       => 'Votre note',
+			'Your review'                                       => 'Votre avis',
+			'More products'                                     => 'Plus de produits',
+			'Shop By Department'                                => 'Nos rayons',
+			'View cart'                                         => 'Voir le panier',
+			'Checkout'                                          => 'Commander',
+			'Subtotal:'                                         => 'Sous-total :',
+			'No products in the cart.'                          => 'Votre panier est vide.',
+			'Continue shopping'                                 => 'Continuer mes achats',
+			'Read more'                                         => 'Lire la suite',
+			'Add to cart'                                       => 'Ajouter au panier',
+			'Select options'                                    => 'Choisir les options',
+			'Sale!'                                             => 'Promo !',
+			'Sale'                                              => 'Promo',
+			'Out of stock'                                      => 'Rupture de stock',
+			'Share:'                                            => 'Partager :',
+			'Categories:'                                       => 'Catégories :',
+			'Category:'                                         => 'Catégorie :',
+			'Tags:'                                             => 'Étiquettes :',
+			'Showing all %d results'                            => 'Affichage des %d résultats',
+			'Sort by'                                           => 'Trier par',
+			'Send your message'                                 => 'Envoyer votre message',
+		);
+	}
+	return $map;
+}
+add_filter( 'gettext', function ( $translation, $text, $domain ) {
+	if ( is_admin() && ! wp_doing_ajax() ) {
+		return $translation;
+	}
+	$map = fmc_fr_strings();
+	if ( $translation === $text && isset( $map[ $text ] ) ) {
+		return $map[ $text ];
+	}
+	if ( isset( $map[ $translation ] ) ) {
+		return $map[ $translation ];
+	}
+	return $translation;
+}, 20, 3 );
+add_filter( 'gettext_with_context', function ( $translation, $text, $context, $domain ) {
+	if ( is_admin() && ! wp_doing_ajax() ) {
+		return $translation;
+	}
+	$map = fmc_fr_strings();
+	return ( $translation === $text && isset( $map[ $text ] ) ) ? $map[ $text ] : $translation;
+}, 20, 4 );
+
+/**
+ * Filet de sécurité : textes codés en dur dans le script de vérification d'âge
+ * et la barre « ajout au panier » (non traduisibles via gettext).
+ */
+add_action( 'template_redirect', function () {
+	if ( is_admin() || wp_doing_ajax() || is_feed() ) {
+		return;
+	}
+	ob_start( function ( $html ) {
+		$map = array(
+			'"successTitle": "Success!"'                                          => '"successTitle": "Bienvenue !"',
+			'"successText": "You are now being redirected back to the site ..."' => '"successText": "Vous allez être redirigé vers le site…"',
+			'"failTitle": "Sorry!"'                                               => '"failTitle": "Désolé !"',
+			'"failText": "You are not old enough to view the site ..."'          => '"failText": "Vous n\'avez pas l\'âge requis pour accéder au site."',
+			'You&#039;re viewing:'                                                => 'Vous consultez :',
+			'>All category<'                                                      => '>Toutes les catégories<',
+			'>Shop By Department<'                                                => '>Nos rayons<',
+			'<span>Send your message</span>'                                      => '<span>Envoyer votre message</span>',
+			'placeholder="Your review *"'                                         => 'placeholder="Votre avis *"',
+			'>Rate&hellip;<'                                                      => '>Noter&hellip;<',
+			'>Rate…<'                                                             => '>Noter…<',
+			'>Perfect<'                                                           => '>Parfait<',
+			'>Good<'                                                              => '>Bien<',
+			'>Average<'                                                           => '>Moyen<',
+			'>Not that bad<'                                                      => '>Pas mal<',
+			'>Very poor<'                                                         => '>Très mauvais<',
+		);
+		$html = strtr( $html, $map );
+		return preg_replace( '/(<div class="title">\s*)Shop By Department(\s*<\/div>)/', '$1Nos rayons$2', $html );
+	} );
+}, 0 );

@@ -54,3 +54,19 @@ Tout le code ajouté se trouve dans `liquory-child/functions.php` (copie : `liqu
    - réponse aux avis ;
    - NAP strictement identique : « 56 boulevard de la République, 06400 Cannes – 07 44 47 08 02 ».
 5. Mettre à jour WP Rocket et désactiver les extensions inutilisées (Kliken, doublon Facebook Pixel et Facebook for WooCommerce).
+
+## 5. Mise à jour du 28/11 (après-midi)
+- **Photos remplacées** (l'image « panier » générique d'UberEats était utilisée) :
+  - Francine farine T45, La Fournée Dorée, Huile Yarden, Jacquet demi-baguettes, Red Bull Pêche : photos fournies par le gérant.
+  - LU Napolitain, Panzani Coquillettes, Sirop de fraise Belle France : photos tirées d'Open Food Facts.
+- **Encore sans vraie photo** (photo à fournir) : Estathé Thé Glacé Pêche (33cl), Vody Vodka Mix Menthe, Jeu de 54 Cartes, Smart & Fun Mallette de Poker.
+- **Liens de démo du thème supprimés** :
+  - les éléments 791 à 800 du menu vertical caché, qui portaient 113 liens vers source.wpopal.com ;
+  - le carrousel de marques fictives sur l'accueil (section Elementor 8a3beba).
+  - Résultat : 0 lien wpopal sur le site.
+- **Textes anglais traduits en français** (thème enfant) :
+  - message après « Oui » à la vérification d'âge (« Bienvenue ! »), « You're viewing » → « Vous consultez » ;
+  - connexion, recherche, panier, avis produit, bouton du formulaire de contact, « Shop By Department » → « Nos rayons ».
+- **Menus** :
+  - nouveau menu « Catégories (mobile) » assigné à l'emplacement *vertical* : avant, l'onglet catégories mobile listait les pages Panier, Validation de commande, Wishlist… ;
+  - Épicerie et Boissons énergisantes ajoutées au menu mobile.
