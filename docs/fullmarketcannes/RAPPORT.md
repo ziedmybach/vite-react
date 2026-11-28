@@ -88,3 +88,11 @@ Tout le code ajouté se trouve dans `liquory-child/functions.php` (copie : `liqu
   - **cause des échecs** : OVH refuse les envois (« Mail quota exceeded for info@fullmarketcannes.fr: limit of 200 messages per hour »). Le site n'envoie que quelques e-mails par semaine, donc la boîte info@ est probablement utilisée ailleurs, voire piratée (spam) ;
   - copie à naccaraali@gmail.com ajoutée sur les e-mails Nouvelle commande, Commande annulée et Commande échouée (destinataire principal : info@) ;
   - formulaire de contact (n° 6798) corrigé : expéditeur de la démo `wordpress@dev2.wpopal.com` remplacé par info@, destinataire info@, sujet et champs en français, messages en français.
+
+## 7. Produits en double
+- Revue des 146 fiches : un seul vrai doublon, Bumbu Original.
+  - Fiche conservée : n° 7375 à 65 €, avec sa description longue ; la photo du dos de la bouteille de l'autre fiche a été ajoutée à sa galerie.
+  - Fiche n° 7145 (41 €) mise à la corbeille, donc récupérable. Son ancienne adresse redirige en 301 vers la fiche conservée (thème enfant).
+- Les autres fiches proches sont des formats ou des parfums différents (Coca 33cl/50cl/1,5L, Old Nick pina colada / punch coco, Saint James blanc / ambré…) et sont conservées.
+- Aucune page boutique ou catégorie n'affichait un produit deux fois.
+- Hennessy VS retiré de la catégorie Whisky (il reste dans Cognac).

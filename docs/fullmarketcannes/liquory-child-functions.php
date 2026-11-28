@@ -289,3 +289,17 @@ add_action( 'wp_footer', function () {
 	</script>
 	<?php
 }, 99 );
+
+/**
+ * Redirections 301 des produits en double supprimés vers la fiche conservée.
+ */
+add_action( 'template_redirect', function () {
+	$map = array(
+		'/produit/bumbu-rhum-epice-original-70cl/' => '/produit/bumbu-original-rhum-ambre-epice-des-caraibes-700ml/',
+	);
+	$path = trailingslashit( wp_parse_url( $_SERVER['REQUEST_URI'], PHP_URL_PATH ) );
+	if ( isset( $map[ $path ] ) ) {
+		wp_safe_redirect( home_url( $map[ $path ] ), 301 );
+		exit;
+	}
+}, 1 );
