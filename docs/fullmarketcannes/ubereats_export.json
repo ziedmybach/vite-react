@@ -1,0 +1,360 @@
+[
+ {
+  "categorie": "Energy",
+  "produits": [
+   {
+    "titre": "Red Bull - Summer edition boisson énergisante, abricot-fraise (250ml)",
+    "prix": 3.99
+   },
+   {
+    "titre": "Red Bull - Boisson énergisante (250ml)",
+    "prix": 3.99
+   },
+   {
+    "titre": "Vody VODKA TROPICAL",
+    "prix": 8.99
+   },
+   {
+    "titre": "Red Bull - The red edition boisson énergisante, pastèque (250ml)",
+    "prix": 3.99
+   },
+   {
+    "titre": "Crazy Tiger - Boisson énergisante (1L)",
+    "prix": 5.99
+   },
+   {
+    "titre": "Bantu ice tea peche",
+    "prix": 8.99
+   },
+   {
+    "titre": "VODY MENTHE  VODKA MIX",
+    "prix": 8.99
+   },
+   {
+    "titre": "Red Bull - The white edition boisson énergisante, coco-açaï (250ml)",
+    "prix": 3.99
+   },
+   {
+    "titre": "Bantu - Cocktail de vodka aux fruits prêt à boire, gingembre ananas (250ml)",
+    "prix": 8.99
+   },
+   {
+    "titre": "Red Bull - Boisson énergisante, pêche nectarine (250ml)",
+    "prix": 3.99
+   }
+  ]
+ },
+ {
+  "categorie": "Eau Softs 🥤",
+  "produits": [
+   {
+    "titre": "Cristaline - Eau de source (1,5L)",
+    "prix": 1.99
+   },
+   {
+    "titre": "Evian - Eau minérale naturelle (6 x 1,5L)",
+    "prix": 8.0
+   },
+   {
+    "titre": "Coca-Cola - Soda moins sucré, original (1,5L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Oasis - Boisson aux fruits, tropical (2L)",
+    "prix": 5.5
+   },
+   {
+    "titre": "Evian - Eau minérale naturelle (1,5L)",
+    "prix": 2.99
+   },
+   {
+    "titre": "Oasis - Boisson non gazeuse aromatisée aux fruits, fraise framboise (2L)",
+    "prix": 5.5
+   },
+   {
+    "titre": "Schweppes - Boisson gazeuse aromatisée, citron (1,5L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Schweppes - Boisson gazeuse aromatisée, citron (1,5L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Sprite - Boisson gazéifiée aromatisée, citron vert (1,25L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Oasis Fraise Framboise 33CL",
+    "prix": 2.5
+   },
+   {
+    "titre": "Fanta - Boisson rafraîchissante au jus d'orange, orange (1,5L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Oasis - Boisson aromatisée aux fruits, pomme cassis framboise (2L)",
+    "prix": 5.5
+   },
+   {
+    "titre": "Coca-Cola - Boisson gazeuse, cerise (500ml)",
+    "prix": 2.99
+   },
+   {
+    "titre": "Schweppes - Soda aux saveurs de 4 agrumes (1,5L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Fanta - Boisson gazeuse, orange (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Coca-Cola cherry 1,5 L",
+    "prix": 4.99
+   },
+   {
+    "titre": "Coca-Cola - Soda (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Cristaline - Eau de source état naturel (500ml)",
+    "prix": 1.0
+   },
+   {
+    "titre": "Perrier - Eau minérale naturelle gazeuse (1L)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Lipton - Boisson de thé goût pêche avec sucres et édulcorant (330 ml) (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Lmon fanta (33cl)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Schweppes - Boisson gazeuse rafraîchissante, agrumes (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Oasis - Boisson pomme poire (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Schweppes boisson gazeuse (1.5 L) (Agrumes)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Caraïbos - Jus de fruit ananas (330ml)",
+    "prix": 2.9
+   },
+   {
+    "titre": "Schweppes - Boisson gazeuse indian tonic (1,5L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Coca-Cola - Soda aromatisé, vanille (1,25L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Coca-Cola - Boisson gazeuse, original (500ml)",
+    "prix": 2.99
+   },
+   {
+    "titre": "Coca-Cola - Boissons gazeuses, vanille (330ml)",
+    "prix": 2.6
+   },
+   {
+    "titre": "Caraïbos - Boisson à la banane (330ml)",
+    "prix": 2.9
+   },
+   {
+    "titre": "Coca-Cola - Boisson au soda rafraîchissante aux extraits, cerise (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Oasis pomme poire 33cl",
+    "prix": 2.5
+   },
+   {
+    "titre": "Orangina - Soda à l'orange et sa pulpe (1,5L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Estathe - Thé glacé (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Oasis - Boisson rafraîchissante aux fruits et à l'eau de source, pomme - cassis - framboise (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Lipton - Thé glacé saveur framboise (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Sprite - Boisson rafraîchissante aux arômes naturels de citron et citron vert, citron-citron vert (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Fanta - Boisson rafraîchissante aux fruits et arômes naturels, orange (500ml)",
+    "prix": 2.99
+   },
+   {
+    "titre": "Oasis pomme cassis framboise 33 cl",
+    "prix": 2.5
+   },
+   {
+    "titre": "Lipton - Thé glacé aromatisé aux fruits, pêche (500ml)",
+    "prix": 2.99
+   },
+   {
+    "titre": "Coca-Cola - Boisson gazeuse sans sucre (1,5L)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Coca-Cola - Boisson rafraîchissante sans sucre (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Oasis - Boisson tropical rafraîchissante aux fruits (330ml)",
+    "prix": 2.5
+   },
+   {
+    "titre": "Belle France - Sirop, fraise",
+    "prix": 5.99
+   },
+   {
+    "titre": "Orangina - Boisson gazeuse pétillante à l'orange et sa pulpe (330ml)",
+    "prix": 2.5
+   }
+  ]
+ },
+ {
+  "categorie": "Biscuits Gâteaux",
+  "produits": [
+   {
+    "titre": "Granola - Biscuits sablés nappés, chocolat au lait (16)",
+    "prix": 3.5
+   },
+   {
+    "titre": "Nutella - Ferrero biscuits fourrés, noisette-cacao (12)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Prince - Biscuits au blé complet, lait-choco (300g)",
+    "prix": 3.5
+   },
+   {
+    "titre": "LU - Figolu biscuits, figues (11)",
+    "prix": 3.99
+   },
+   {
+    "titre": "Pim's - Biscuits aromatisés, fraise (15)",
+    "prix": 3.5
+   },
+   {
+    "titre": "LU - Gâteaux napolitain, chocolat (6)",
+    "prix": 3.99
+   }
+  ]
+ },
+ {
+  "categorie": "Épicerie , pâtes , semoule ,soupe , huile , riz",
+  "produits": [
+   {
+    "titre": "Taureau Ailé - Riz basmati du penjab (500g)",
+    "prix": 4.9
+   },
+   {
+    "titre": "Coquillettes, qualité or - panzani",
+    "prix": 2.9
+   },
+   {
+    "titre": "Francine - Farine de blé t45 (1kg)",
+    "prix": 3.99
+   },
+   {
+    "titre": "La Fournée dorée - Pains à burger briochés, nature (6)",
+    "prix": 4.99
+   },
+   {
+    "titre": "Terra Delyssa - Huile d'olive vierge extra (750ml)",
+    "prix": 19.0
+   },
+   {
+    "titre": "Harrys - Pain de mie longue conservation nature (16)",
+    "prix": 2.99
+   },
+   {
+    "titre": "LU - Heudebert la biscotte nature (300g)",
+    "prix": 3.9
+   },
+   {
+    "titre": "Huile de tournesol yarden",
+    "prix": 4.99
+   },
+   {
+    "titre": "Panzani - Pâtes fantaisies penne rigate (500g)",
+    "prix": 2.9
+   },
+   {
+    "titre": "Panzani - Pâtes spaghettis (500g)",
+    "prix": 2.9
+   },
+   {
+    "titre": "Jacquet - Demi-baguette précuites (2)",
+    "prix": 2.99
+   }
+  ]
+ },
+ {
+  "categorie": "Thés Et Cafés",
+  "produits": [
+   {
+    "titre": "Lipton - Thé vert classique (30)",
+    "prix": 3.8
+   },
+   {
+    "titre": "Grand-Mère café moulu 250 g",
+    "prix": 4.95
+   },
+   {
+    "titre": "L'OR - Café espresso décaféiné en capsules intensité 6 (52g)",
+    "prix": 6.9
+   }
+  ]
+ },
+ {
+  "categorie": "Droguerie Jeux et Divers",
+  "produits": [
+   {
+    "titre": "Cigarette Malboro Format briquet ",
+    "prix": 15.0
+   },
+   {
+    "titre": "Miel Black Horse",
+    "prix": 10.0
+   },
+   {
+    "titre": "Miel Supreme Black Horse",
+    "prix": 12.0
+   },
+   {
+    "titre": "Briquet BiC",
+    "prix": 4.0
+   },
+   {
+    "titre": "Jeu de 54 cartes",
+    "prix": 4.99
+   },
+   {
+    "titre": "Smart & Fun - Ensemble de jeu de poker",
+    "prix": 35.0
+   },
+   {
+    "titre": "Briquet ",
+    "prix": 2.9
+   }
+  ]
+ }
+]
