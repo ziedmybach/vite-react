@@ -1,0 +1,370 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Commandly 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/commandly\n"
+"POT-Creation-Date: 2026-12-10\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: commandly\n"
+
+msgid "Store pickup"
+msgstr ""
+
+msgid "Missing or invalid WhatsApp number."
+msgstr ""
+
+msgid "CallMeBot can only message the store owner. Set up the WhatsApp Cloud API to message customers."
+msgstr ""
+
+msgid "No automatic sending provider configured (click-to-chat links only)."
+msgstr ""
+
+msgid "WhatsApp Cloud API token or phone number ID is missing."
+msgstr ""
+
+#, php-format
+msgid "Sent (id %s)"
+msgstr ""
+
+msgid "Outside the 24-hour window: set an approved template in the settings."
+msgstr ""
+
+#, php-format
+msgid "Error %s:"
+msgstr ""
+
+msgid "CallMeBot API key is missing."
+msgstr ""
+
+msgid "Sent"
+msgstr ""
+
+#, php-format
+msgid "Error %s"
+msgstr ""
+
+msgid "🛒 *New order #{order_number}* – {site_name}\n\n👤 {full_name}\n📞 {phone}\n📍 {address}\n\n🧾 *Items*\n{items}\n\n🚚 {shipping_method}\n💳 {payment_method}\n💰 *Total: {total}*\n📝 {note}\n\n🔗 {admin_url}"
+msgstr ""
+
+msgid "Hello {first_name} 👋\n\nThank you for your order *#{order_number}* at {site_name}!\n\n🧾 *Summary*\n{items}\n\n💰 *Total: {total}* ({payment_method})\n📍 Delivery: {address}\n\nWe are preparing your order. Any question? Just reply to this message."
+msgstr ""
+
+msgid "Hello {first_name} 🚚\n\nYour order *#{order_number}* is on its way!\n\nThank you for your trust – {site_name}"
+msgstr ""
+
+msgid "📩 *New message* – {form_name}\n{site_name}\n\n{fields}\n\n🌐 {page_url}\n💬 {reply_link}"
+msgstr ""
+
+msgid "Hello {site_name} 👋\nI just placed order *#{order_number}*:\n\n{items}\n\n💰 Total: {total}\n📍 {address}\n👤 {full_name} – {phone}"
+msgstr ""
+
+#, php-format
+msgid "Reply on WhatsApp: %s"
+msgstr ""
+
+msgid "Store owner: no WhatsApp number configured."
+msgstr ""
+
+msgid "Store owner"
+msgstr ""
+
+msgid "Customer"
+msgstr ""
+
+msgid "(no number)"
+msgstr ""
+
+msgid "Customer (order on its way)"
+msgstr ""
+
+msgid "Follow your order on WhatsApp"
+msgstr ""
+
+msgid "Send us your order summary in one click and we will confirm the delivery directly on WhatsApp."
+msgstr ""
+
+msgid "Send my order on WhatsApp"
+msgstr ""
+
+msgid "Send order on WhatsApp (customer + store owner)"
+msgstr ""
+
+msgid "WhatsApp notifications"
+msgstr ""
+
+msgid "•••••••• saved (leave empty to keep)"
+msgstr ""
+
+msgid "delete"
+msgstr ""
+
+msgid "Commandly – WhatsApp order notifications"
+msgstr ""
+
+msgid "Get every WooCommerce order and every contact form message on WhatsApp, instantly."
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Enable WhatsApp notifications"
+msgstr ""
+
+msgid "Store owner WhatsApp number(s)"
+msgstr ""
+
+msgid "One or more numbers separated by commas. International format recommended (+33…)."
+msgstr ""
+
+msgid "Default country calling code"
+msgstr ""
+
+msgid "Used for local numbers, e.g. 33 for France, 216 for Tunisia."
+msgstr ""
+
+msgid "Store phone shown to customers"
+msgstr ""
+
+msgid "Available in messages with {shop_phone}."
+msgstr ""
+
+msgid "Send when the order becomes"
+msgstr ""
+
+msgid "Recommended: Processing and On hold. Each order is sent only once."
+msgstr ""
+
+msgid "Recipients"
+msgstr ""
+
+msgid "Store owner: new order"
+msgstr ""
+
+msgid "Customer: order confirmation"
+msgstr ""
+
+msgid "Customer: \"on its way\" when the order is Completed"
+msgstr ""
+
+msgid "\"Send my order on WhatsApp\" button on the order received page (no API needed)"
+msgstr ""
+
+msgid "WooCommerce is not active: order notifications are hidden. Contact form notifications work without it."
+msgstr ""
+
+msgid "Contact forms"
+msgstr ""
+
+msgid "Form notifications"
+msgstr ""
+
+msgid "Send every contact form submission to the owner on WhatsApp"
+msgstr ""
+
+#, php-format
+msgid "Detected on this site: %s."
+msgstr ""
+
+msgid "No supported form plugin detected yet. Supported: Contact Form 7, WPForms, Elementor Pro, Gravity Forms, Fluent Forms, Ninja Forms."
+msgstr ""
+
+msgid "Ignore these forms"
+msgstr ""
+
+msgid "Newsletter, Login"
+msgstr ""
+
+msgid "Form titles separated by commas."
+msgstr ""
+
+msgid "Automatic sending"
+msgstr ""
+
+msgid "Provider"
+msgstr ""
+
+msgid "None: click-to-chat links only (customer button + WhatsApp box on each order)"
+msgstr ""
+
+msgid "WhatsApp Cloud API (Meta, official): store owner + customers"
+msgstr ""
+
+msgid "CallMeBot (free): store owner only"
+msgstr ""
+
+msgid "WhatsApp Cloud API"
+msgstr ""
+
+msgid "Meta for Developers > your app > WhatsApp > API setup: copy a permanent access token (system user) and the phone number ID. To message a customer who has not written to you in the last 24 hours, Meta requires an approved message template. Parameters sent: {{1}} first name, {{2}} order number, {{3}} total, {{4}} items, {{5}} address."
+msgstr ""
+
+msgid "Access token"
+msgstr ""
+
+msgid "Phone number ID"
+msgstr ""
+
+msgid "API version"
+msgstr ""
+
+msgid "Customer confirmation template"
+msgstr ""
+
+msgid "\"On its way\" template"
+msgstr ""
+
+msgid "Store owner template"
+msgstr ""
+
+msgid "Optional. Leave empty to send the full text message below (works if the owner wrote to the store number in the last 24 hours)."
+msgstr ""
+
+msgid "Contact form template"
+msgstr ""
+
+msgid "Optional. Parameters: {{1}} form name, {{2}} fields on one line."
+msgstr ""
+
+msgid "Template language"
+msgstr ""
+
+msgid "CallMeBot (store owner)"
+msgstr ""
+
+msgid "From the owner's WhatsApp, send \"I allow callmebot to send me messages\" to +34 644 66 32 62 to receive an API key. The key is tied to one number: put it first in the store owner numbers."
+msgstr ""
+
+msgid "CallMeBot API key"
+msgstr ""
+
+msgid "Messages"
+msgstr ""
+
+msgid "Order placeholders:"
+msgstr ""
+
+msgid "Form placeholders:"
+msgstr ""
+
+msgid "WhatsApp formatting: *bold*, _italic_."
+msgstr ""
+
+msgid "Contact form message (owner)"
+msgstr ""
+
+msgid "Message to the store owner"
+msgstr ""
+
+msgid "Customer confirmation"
+msgstr ""
+
+msgid "Order on its way (customer)"
+msgstr ""
+
+msgid "Prefilled message of the customer button"
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
+
+msgid "Test"
+msgstr ""
+
+msgid "Sample contact form message"
+msgstr ""
+
+msgid "Order message"
+msgstr ""
+
+msgid "Order ID:"
+msgstr ""
+
+msgid "latest"
+msgstr ""
+
+msgid "Send to:"
+msgstr ""
+
+msgid "store owner number by default"
+msgstr ""
+
+msgid "Sends the store owner message of the chosen order (or the latest one) through the selected provider. With the \"None\" provider it only shows a preview and the wa.me link."
+msgstr ""
+
+msgid "Send a test message"
+msgstr ""
+
+msgid "Not allowed."
+msgstr ""
+
+msgid "No order found for the test."
+msgstr ""
+
+msgid "Preview (no sending provider configured):"
+msgstr ""
+
+msgid "(store owner number missing)"
+msgstr ""
+
+#, php-format
+msgid "Test with order #%1$s to +%2$s:"
+msgstr ""
+
+msgid "Contact form (test)"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Hello, I would like a quote."
+msgstr ""
+
+msgid "Confirm to customer"
+msgstr ""
+
+msgid "\"On its way\" message"
+msgstr ""
+
+msgid "Customer:"
+msgstr ""
+
+msgid "No valid phone number for this customer."
+msgstr ""
+
+msgid "failed (see order notes)"
+msgstr ""
+
+msgid "queued"
+msgstr ""
+
+#, php-format
+msgid "sent on %s"
+msgstr ""
+
+msgid "Automatic sending:"
+msgstr ""
+
+msgid "Resend: Order actions > \"Send order on WhatsApp\"."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Get every WooCommerce order and every contact form message on WhatsApp, instantly. Store owner and customers notified (WhatsApp Cloud API, CallMeBot or click-to-chat links). Works with Contact Form 7, WPForms, Elementor, Gravity Forms, Fluent Forms and Ninja Forms."
+msgstr ""
+
+msgid "Commandly – Order & Contact Form Notifications"
+msgstr ""

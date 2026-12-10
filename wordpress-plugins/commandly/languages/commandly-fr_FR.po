@@ -1,0 +1,372 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Commandly 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/commandly\n"
+"POT-Creation-Date: 2026-12-10\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: commandly\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Store pickup"
+msgstr "Retrait en magasin"
+
+msgid "Missing or invalid WhatsApp number."
+msgstr "Numéro WhatsApp manquant ou invalide."
+
+msgid "CallMeBot can only message the store owner. Set up the WhatsApp Cloud API to message customers."
+msgstr "CallMeBot ne peut écrire qu'au vendeur. Configurez WhatsApp Cloud API pour écrire aux clients."
+
+msgid "No automatic sending provider configured (click-to-chat links only)."
+msgstr "Aucun fournisseur d'envoi automatique configuré (liens wa.me uniquement)."
+
+msgid "WhatsApp Cloud API token or phone number ID is missing."
+msgstr "Jeton ou identifiant du numéro WhatsApp Cloud API manquant."
+
+#, php-format
+msgid "Sent (id %s)"
+msgstr "Envoyé (id %s)"
+
+msgid "Outside the 24-hour window: set an approved template in the settings."
+msgstr "Hors fenêtre de 24 h : renseignez un modèle approuvé dans les réglages."
+
+#, php-format
+msgid "Error %s:"
+msgstr "Erreur %s :"
+
+msgid "CallMeBot API key is missing."
+msgstr "Clé API CallMeBot manquante."
+
+msgid "Sent"
+msgstr "Envoyé"
+
+#, php-format
+msgid "Error %s"
+msgstr "Erreur %s"
+
+msgid "🛒 *New order #{order_number}* – {site_name}\n\n👤 {full_name}\n📞 {phone}\n📍 {address}\n\n🧾 *Items*\n{items}\n\n🚚 {shipping_method}\n💳 {payment_method}\n💰 *Total: {total}*\n📝 {note}\n\n🔗 {admin_url}"
+msgstr "🛒 *Nouvelle commande n°{order_number}* – {site_name}\n\n👤 {full_name}\n📞 {phone}\n📍 {address}\n\n🧾 *Articles*\n{items}\n\n🚚 {shipping_method}\n💳 {payment_method}\n💰 *Total : {total}*\n📝 {note}\n\n🔗 {admin_url}"
+
+msgid "Hello {first_name} 👋\n\nThank you for your order *#{order_number}* at {site_name}!\n\n🧾 *Summary*\n{items}\n\n💰 *Total: {total}* ({payment_method})\n📍 Delivery: {address}\n\nWe are preparing your order. Any question? Just reply to this message."
+msgstr "Bonjour {first_name} 👋\n\nMerci pour votre commande *n°{order_number}* chez {site_name} !\n\n🧾 *Récapitulatif*\n{items}\n\n💰 *Total : {total}* ({payment_method})\n📍 Livraison : {address}\n\nNous préparons votre commande. Une question ? Répondez simplement à ce message."
+
+msgid "Hello {first_name} 🚚\n\nYour order *#{order_number}* is on its way!\n\nThank you for your trust – {site_name}"
+msgstr "Bonjour {first_name} 🚚\n\nVotre commande *n°{order_number}* est en route !\n\nMerci de votre confiance – {site_name}"
+
+msgid "📩 *New message* – {form_name}\n{site_name}\n\n{fields}\n\n🌐 {page_url}\n💬 {reply_link}"
+msgstr "📩 *Nouveau message* – {form_name}\n{site_name}\n\n{fields}\n\n🌐 {page_url}\n💬 {reply_link}"
+
+msgid "Hello {site_name} 👋\nI just placed order *#{order_number}*:\n\n{items}\n\n💰 Total: {total}\n📍 {address}\n👤 {full_name} – {phone}"
+msgstr "Bonjour {site_name} 👋\nJe viens de passer la commande *n°{order_number}* :\n\n{items}\n\n💰 Total : {total}\n📍 {address}\n👤 {full_name} – {phone}"
+
+#, php-format
+msgid "Reply on WhatsApp: %s"
+msgstr "Répondre sur WhatsApp : %s"
+
+msgid "Store owner: no WhatsApp number configured."
+msgstr "Vendeur : aucun numéro WhatsApp configuré."
+
+msgid "Store owner"
+msgstr "Vendeur"
+
+msgid "Customer"
+msgstr "Client"
+
+msgid "(no number)"
+msgstr "(sans numéro)"
+
+msgid "Customer (order on its way)"
+msgstr "Client (commande en route)"
+
+msgid "Follow your order on WhatsApp"
+msgstr "Suivez votre commande sur WhatsApp"
+
+msgid "Send us your order summary in one click and we will confirm the delivery directly on WhatsApp."
+msgstr "Envoyez-nous votre récapitulatif en un clic : nous vous confirmons la livraison directement sur WhatsApp."
+
+msgid "Send my order on WhatsApp"
+msgstr "Envoyer ma commande sur WhatsApp"
+
+msgid "Send order on WhatsApp (customer + store owner)"
+msgstr "Envoyer la commande sur WhatsApp (client + vendeur)"
+
+msgid "WhatsApp notifications"
+msgstr "Notifications WhatsApp"
+
+msgid "•••••••• saved (leave empty to keep)"
+msgstr "•••••••• enregistré (laisser vide pour conserver)"
+
+msgid "delete"
+msgstr "supprimer"
+
+msgid "Commandly – WhatsApp order notifications"
+msgstr "Commandly – Commandes sur WhatsApp"
+
+msgid "Get every WooCommerce order and every contact form message on WhatsApp, instantly."
+msgstr "Recevez chaque commande WooCommerce et chaque message de formulaire de contact sur WhatsApp, instantanément."
+
+msgid "General"
+msgstr "Général"
+
+msgid "Enable"
+msgstr "Activer"
+
+msgid "Enable WhatsApp notifications"
+msgstr "Activer les notifications WhatsApp"
+
+msgid "Store owner WhatsApp number(s)"
+msgstr "Numéro(s) WhatsApp du vendeur"
+
+msgid "One or more numbers separated by commas. International format recommended (+33…)."
+msgstr "Un ou plusieurs numéros séparés par des virgules. Format international conseillé (+33…)."
+
+msgid "Default country calling code"
+msgstr "Indicatif pays par défaut"
+
+msgid "Used for local numbers, e.g. 33 for France, 216 for Tunisia."
+msgstr "Utilisé pour les numéros locaux, ex. 33 pour la France, 216 pour la Tunisie."
+
+msgid "Store phone shown to customers"
+msgstr "Téléphone de la boutique affiché aux clients"
+
+msgid "Available in messages with {shop_phone}."
+msgstr "Disponible dans les messages avec {shop_phone}."
+
+msgid "Send when the order becomes"
+msgstr "Envoyer quand la commande passe en"
+
+msgid "Recommended: Processing and On hold. Each order is sent only once."
+msgstr "Recommandé : En cours et En attente. Chaque commande n'est envoyée qu'une seule fois."
+
+msgid "Recipients"
+msgstr "Destinataires"
+
+msgid "Store owner: new order"
+msgstr "Vendeur : nouvelle commande"
+
+msgid "Customer: order confirmation"
+msgstr "Client : confirmation de commande"
+
+msgid "Customer: \"on its way\" when the order is Completed"
+msgstr "Client : « commande en route » quand la commande passe en Terminée"
+
+msgid "\"Send my order on WhatsApp\" button on the order received page (no API needed)"
+msgstr "Bouton « Envoyer ma commande sur WhatsApp » sur la page Commande reçue (sans API)"
+
+msgid "WooCommerce is not active: order notifications are hidden. Contact form notifications work without it."
+msgstr "WooCommerce n'est pas actif : les notifications de commande sont masquées. Les notifications de formulaires fonctionnent sans WooCommerce."
+
+msgid "Contact forms"
+msgstr "Formulaires de contact"
+
+msgid "Form notifications"
+msgstr "Notifications de formulaires"
+
+msgid "Send every contact form submission to the owner on WhatsApp"
+msgstr "Envoyer chaque message de formulaire de contact au propriétaire sur WhatsApp"
+
+#, php-format
+msgid "Detected on this site: %s."
+msgstr "Détecté sur ce site : %s."
+
+msgid "No supported form plugin detected yet. Supported: Contact Form 7, WPForms, Elementor Pro, Gravity Forms, Fluent Forms, Ninja Forms."
+msgstr "Aucune extension de formulaire compatible détectée. Compatibles : Contact Form 7, WPForms, Elementor Pro, Gravity Forms, Fluent Forms, Ninja Forms."
+
+msgid "Ignore these forms"
+msgstr "Ignorer ces formulaires"
+
+msgid "Newsletter, Login"
+msgstr "Newsletter, Connexion"
+
+msgid "Form titles separated by commas."
+msgstr "Titres des formulaires, séparés par des virgules."
+
+msgid "Automatic sending"
+msgstr "Envoi automatique"
+
+msgid "Provider"
+msgstr "Fournisseur"
+
+msgid "None: click-to-chat links only (customer button + WhatsApp box on each order)"
+msgstr "Aucun : liens wa.me uniquement (bouton client + boîte WhatsApp dans chaque commande)"
+
+msgid "WhatsApp Cloud API (Meta, official): store owner + customers"
+msgstr "WhatsApp Cloud API (Meta, officiel) : vendeur + clients"
+
+msgid "CallMeBot (free): store owner only"
+msgstr "CallMeBot (gratuit) : vendeur uniquement"
+
+msgid "WhatsApp Cloud API"
+msgstr "WhatsApp Cloud API"
+
+msgid "Meta for Developers > your app > WhatsApp > API setup: copy a permanent access token (system user) and the phone number ID. To message a customer who has not written to you in the last 24 hours, Meta requires an approved message template. Parameters sent: {{1}} first name, {{2}} order number, {{3}} total, {{4}} items, {{5}} address."
+msgstr "Meta for Developers > votre app > WhatsApp > Configuration de l'API : copiez un jeton d'accès permanent (utilisateur système) et l'ID du numéro de téléphone. Pour écrire à un client qui ne vous a pas écrit dans les dernières 24 h, Meta impose un modèle de message approuvé. Paramètres envoyés : {{1}} prénom, {{2}} n° de commande, {{3}} total, {{4}} articles, {{5}} adresse."
+
+msgid "Access token"
+msgstr "Jeton d'accès"
+
+msgid "Phone number ID"
+msgstr "ID du numéro de téléphone"
+
+msgid "API version"
+msgstr "Version de l'API"
+
+msgid "Customer confirmation template"
+msgstr "Modèle « confirmation client »"
+
+msgid "\"On its way\" template"
+msgstr "Modèle « commande en route »"
+
+msgid "Store owner template"
+msgstr "Modèle « vendeur »"
+
+msgid "Optional. Leave empty to send the full text message below (works if the owner wrote to the store number in the last 24 hours)."
+msgstr "Facultatif. Laissez vide pour envoyer le message texte complet ci-dessous (fonctionne si le vendeur a écrit au numéro de la boutique dans les 24 dernières heures)."
+
+msgid "Contact form template"
+msgstr "Modèle « formulaire de contact »"
+
+msgid "Optional. Parameters: {{1}} form name, {{2}} fields on one line."
+msgstr "Facultatif. Paramètres : {{1}} nom du formulaire, {{2}} champs sur une ligne."
+
+msgid "Template language"
+msgstr "Langue des modèles"
+
+msgid "CallMeBot (store owner)"
+msgstr "CallMeBot (vendeur)"
+
+msgid "From the owner's WhatsApp, send \"I allow callmebot to send me messages\" to +34 644 66 32 62 to receive an API key. The key is tied to one number: put it first in the store owner numbers."
+msgstr "Depuis le WhatsApp du vendeur, envoyez « I allow callmebot to send me messages » au +34 644 66 32 62 pour recevoir une clé API. La clé est liée à un seul numéro : mettez-le en premier dans les numéros vendeur."
+
+msgid "CallMeBot API key"
+msgstr "Clé API CallMeBot"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "Order placeholders:"
+msgstr "Variables des commandes :"
+
+msgid "Form placeholders:"
+msgstr "Variables des formulaires :"
+
+msgid "WhatsApp formatting: *bold*, _italic_."
+msgstr "Mise en forme WhatsApp : *gras*, _italique_."
+
+msgid "Contact form message (owner)"
+msgstr "Message de formulaire de contact (propriétaire)"
+
+msgid "Message to the store owner"
+msgstr "Message au vendeur"
+
+msgid "Customer confirmation"
+msgstr "Confirmation au client"
+
+msgid "Order on its way (customer)"
+msgstr "Commande en route (client)"
+
+msgid "Prefilled message of the customer button"
+msgstr "Message prérempli du bouton client"
+
+msgid "Save settings"
+msgstr "Enregistrer les réglages"
+
+msgid "Test"
+msgstr "Tester"
+
+msgid "Sample contact form message"
+msgstr "Exemple de message de formulaire"
+
+msgid "Order message"
+msgstr "Message de commande"
+
+msgid "Order ID:"
+msgstr "N° de commande :"
+
+msgid "latest"
+msgstr "dernière"
+
+msgid "Send to:"
+msgstr "Envoyer à :"
+
+msgid "store owner number by default"
+msgstr "numéro vendeur par défaut"
+
+msgid "Sends the store owner message of the chosen order (or the latest one) through the selected provider. With the \"None\" provider it only shows a preview and the wa.me link."
+msgstr "Envoie le message vendeur de la commande choisie (ou de la dernière) via le fournisseur sélectionné. Avec le fournisseur « Aucun », affiche seulement un aperçu et le lien wa.me."
+
+msgid "Send a test message"
+msgstr "Envoyer un message test"
+
+msgid "Not allowed."
+msgstr "Non autorisé."
+
+msgid "No order found for the test."
+msgstr "Aucune commande trouvée pour le test."
+
+msgid "Preview (no sending provider configured):"
+msgstr "Aperçu (aucun fournisseur d'envoi configuré) :"
+
+msgid "(store owner number missing)"
+msgstr "(numéro vendeur manquant)"
+
+#, php-format
+msgid "Test with order #%1$s to +%2$s:"
+msgstr "Test avec la commande n°%1$s vers +%2$s :"
+
+msgid "Contact form (test)"
+msgstr "Formulaire de contact (test)"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Hello, I would like a quote."
+msgstr "Bonjour, je souhaite un devis."
+
+msgid "Confirm to customer"
+msgstr "Confirmer au client"
+
+msgid "\"On its way\" message"
+msgstr "« Commande en route »"
+
+msgid "Customer:"
+msgstr "Client :"
+
+msgid "No valid phone number for this customer."
+msgstr "Pas de numéro de téléphone valide pour ce client."
+
+msgid "failed (see order notes)"
+msgstr "échec (voir les notes de commande)"
+
+msgid "queued"
+msgstr "en file d'attente"
+
+#, php-format
+msgid "sent on %s"
+msgstr "fait le %s"
+
+msgid "Automatic sending:"
+msgstr "Envoi automatique :"
+
+msgid "Resend: Order actions > \"Send order on WhatsApp\"."
+msgstr "Renvoyer : Actions de commande > « Envoyer la commande sur WhatsApp »."
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Get every WooCommerce order and every contact form message on WhatsApp, instantly. Store owner and customers notified (WhatsApp Cloud API, CallMeBot or click-to-chat links). Works with Contact Form 7, WPForms, Elementor, Gravity Forms, Fluent Forms and Ninja Forms."
+msgstr "Recevez chaque commande WooCommerce et chaque message de formulaire de contact sur WhatsApp, instantanément. Vendeur et clients notifiés (WhatsApp Cloud API, CallMeBot ou liens wa.me). Compatible Contact Form 7, WPForms, Elementor, Gravity Forms, Fluent Forms et Ninja Forms."
+
+msgid "Commandly – Order & Contact Form Notifications"
+msgstr "Commandly – Order & Contact Form Notifications"
