@@ -74,10 +74,20 @@ class Commandly_Message {
 	 * @return string
 	 */
 	public static function render( $template, $order ) {
-		$text = strtr( (string) $template, self::vars( $order ) );
-		// Remove lines left empty, e.g. "📝 —" when there is no customer note.
+		return trim( apply_filters( 'commandly_message', self::fill( $template, self::vars( $order ) ), $template, $order ) );
+	}
+
+	/**
+	 * Replaces placeholders and removes lines left empty (e.g. "📝 —").
+	 *
+	 * @param string $template Template with {placeholders}.
+	 * @param array  $vars     Placeholder => value.
+	 * @return string
+	 */
+	public static function fill( $template, $vars ) {
+		$text = strtr( (string) $template, $vars );
 		$text = preg_replace( '/^\S{1,4} —[ \t]*\n?/mu', '', $text );
-		return trim( apply_filters( 'commandly_message', $text, $template, $order ) );
+		return trim( $text );
 	}
 
 	/**

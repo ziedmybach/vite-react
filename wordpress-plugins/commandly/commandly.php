@@ -1,12 +1,11 @@
 <?php
 /**
- * Plugin Name:       Commandly – Instant Order Messages for WooCommerce
+ * Plugin Name:       Commandly – Order & Contact Form Notifications
  * Plugin URI:        https://marketingduweb.fr/commandly/
- * Description:       Send every WooCommerce order to WhatsApp: the store owner and the customer get a message instantly (WhatsApp Cloud API, CallMeBot or click-to-chat links).
- * Version:           1.0.0
+ * Description:       Get every WooCommerce order and every contact form message on WhatsApp, instantly. Store owner and customers notified (WhatsApp Cloud API, CallMeBot or click-to-chat links). Works with Contact Form 7, WPForms, Elementor, Gravity Forms, Fluent Forms and Ninja Forms.
+ * Version:           1.1.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
- * Requires Plugins:  woocommerce
  * Author:            Marketing du Web
  * Author URI:        https://marketingduweb.fr/
  * License:           GPL-2.0-or-later
@@ -21,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'COMMANDLY_VERSION', '1.0.0' );
+define( 'COMMANDLY_VERSION', '1.1.0' );
 define( 'COMMANDLY_FILE', __FILE__ );
 define( 'COMMANDLY_DIR', plugin_dir_path( __FILE__ ) );
 define( 'COMMANDLY_URL', plugin_dir_url( __FILE__ ) );
@@ -43,23 +42,21 @@ add_action( 'init', function () {
 }, 1 );
 
 add_action( 'plugins_loaded', function () {
-	if ( ! class_exists( 'WooCommerce' ) ) {
-		add_action( 'admin_notices', function () {
-			echo '<div class="notice notice-error"><p>' . esc_html__( 'Commandly requires WooCommerce to be installed and active.', 'commandly' ) . '</p></div>';
-		} );
-		return;
-	}
 	require_once COMMANDLY_DIR . 'includes/class-commandly-settings.php';
 	require_once COMMANDLY_DIR . 'includes/class-commandly-message.php';
 	require_once COMMANDLY_DIR . 'includes/class-commandly-sender.php';
-	require_once COMMANDLY_DIR . 'includes/class-commandly-orders.php';
+	require_once COMMANDLY_DIR . 'includes/class-commandly-forms.php';
 	require_once COMMANDLY_DIR . 'includes/class-commandly-admin.php';
 
-	Commandly_Orders::init();
+	Commandly_Forms::init();
+	if ( class_exists( 'WooCommerce' ) ) {
+		require_once COMMANDLY_DIR . 'includes/class-commandly-orders.php';
+		Commandly_Orders::init();
+	}
 	if ( is_admin() ) {
 		Commandly_Admin::init();
 	}
-} );
+}, 20 );
 
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), function ( $links ) {
 	array_unshift( $links, '<a href="' . esc_url( admin_url( 'admin.php?page=commandly' ) ) . '">' . esc_html__( 'Settings', 'commandly' ) . '</a>' );

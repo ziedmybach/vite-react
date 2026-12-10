@@ -25,6 +25,9 @@ class Commandly_Settings {
 			'notify_customer'     => 'yes',
 			'notify_completed'    => 'yes',
 			'thankyou_button'     => 'yes',
+			'forms_enabled'       => 'yes',
+			'forms_exclude'       => '',
+			'cloud_tpl_form'      => '',
 			'cloud_token'         => '',
 			'cloud_phone_id'      => '',
 			'cloud_api_version'   => 'v21.0',
@@ -40,6 +43,8 @@ class Commandly_Settings {
 			'msg_customer'        => __( "Hello {first_name} 👋\n\nThank you for your order *#{order_number}* at {site_name}!\n\n🧾 *Summary*\n{items}\n\n💰 *Total: {total}* ({payment_method})\n📍 Delivery: {address}\n\nWe are preparing your order. Any question? Just reply to this message.", 'commandly' ),
 			/* translators: WhatsApp message sent to the customer when the order is completed. */
 			'msg_completed'       => __( "Hello {first_name} 🚚\n\nYour order *#{order_number}* is on its way!\n\nThank you for your trust – {site_name}", 'commandly' ),
+			/* translators: WhatsApp message sent to the site owner for a contact form submission. Keep the {placeholders}. */
+			'msg_form'            => __( "📩 *New message* – {form_name}\n{site_name}\n\n{fields}\n\n🌐 {page_url}\n💬 {reply_link}", 'commandly' ),
 			/* translators: Prefilled message of the customer button on the thank-you page. */
 			'msg_thankyou'        => __( "Hello {site_name} 👋\nI just placed order *#{order_number}*:\n\n{items}\n\n💰 Total: {total}\n📍 {address}\n👤 {full_name} – {phone}", 'commandly' ),
 		);
@@ -147,12 +152,12 @@ class Commandly_Settings {
 		$old   = self::all();
 		$d     = self::defaults();
 		$out   = array();
-		foreach ( array( 'enabled', 'notify_vendor', 'notify_customer', 'notify_completed', 'thankyou_button' ) as $k ) {
+		foreach ( array( 'enabled', 'notify_vendor', 'notify_customer', 'notify_completed', 'thankyou_button', 'forms_enabled' ) as $k ) {
 			$out[ $k ] = empty( $input[ $k ] ) ? 'no' : 'yes';
 		}
 		$provider        = isset( $input['provider'] ) ? sanitize_key( $input['provider'] ) : 'none';
 		$out['provider'] = in_array( $provider, array( 'none', 'cloud', 'callmebot' ), true ) ? $provider : 'none';
-		foreach ( array( 'vendor_phones', 'shop_phone', 'cloud_phone_id', 'cloud_api_version', 'cloud_tpl_customer', 'cloud_tpl_vendor', 'cloud_tpl_completed', 'cloud_tpl_lang', 'country_code' ) as $k ) {
+		foreach ( array( 'vendor_phones', 'shop_phone', 'cloud_phone_id', 'cloud_api_version', 'cloud_tpl_customer', 'cloud_tpl_vendor', 'cloud_tpl_completed', 'cloud_tpl_form', 'cloud_tpl_lang', 'country_code', 'forms_exclude' ) as $k ) {
 			$out[ $k ] = isset( $input[ $k ] ) ? sanitize_text_field( wp_unslash( $input[ $k ] ) ) : $d[ $k ];
 		}
 		$out['country_code'] = preg_replace( '/\D+/', '', $out['country_code'] );
@@ -167,7 +172,7 @@ class Commandly_Settings {
 				$out[ $k ] = '';
 			}
 		}
-		foreach ( array( 'msg_vendor', 'msg_customer', 'msg_completed', 'msg_thankyou' ) as $k ) {
+		foreach ( array( 'msg_vendor', 'msg_customer', 'msg_completed', 'msg_thankyou', 'msg_form' ) as $k ) {
 			$v         = isset( $input[ $k ] ) ? sanitize_textarea_field( wp_unslash( $input[ $k ] ) ) : '';
 			$out[ $k ] = '' === trim( $v ) ? $d[ $k ] : $v;
 		}

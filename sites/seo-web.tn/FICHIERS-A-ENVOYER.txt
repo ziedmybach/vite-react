@@ -1,15 +1,17 @@
-Fichiers NOUVEAUX à envoyer sur l'hébergement (dossier racine du site) :
+seo-web.tn : fichiers à envoyer sur l'hébergement (dans le dossier racine du site, en gardant les mêmes dossiers)
+
+NOUVEAUX fichiers :
 assets/img/og-commandly.jpg
 assets/photos/commandly-bouton-client.webp
 assets/photos/commandly-reglages.webp
+assets/photos/commandly-whatsapp-1280.webp
 assets/photos/commandly-whatsapp-480.webp
 assets/photos/commandly-whatsapp-960.webp
-assets/photos/commandly-whatsapp-1280.webp
 assets/photos/commandly-whatsapp.jpg
-downloads/commandly-1.0.0.zip
+downloads/commandly.zip
 plugin-whatsapp-woocommerce/index.html
 
-Fichiers MODIFIÉS à remplacer :
+Fichiers MODIFIÉS (à remplacer) :
 a-propos/index.html
 audit-seo-gratuit/index.html
 audit-seo-tunisie/index.html

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Commandly 1.0.0\n"
+"Project-Id-Version: Commandly 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/commandly\n"
-"POT-Creation-Date: 2026-12-09\n"
+"POT-Creation-Date: 2026-12-10\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -53,7 +53,14 @@ msgstr ""
 msgid "Hello {first_name} 🚚\n\nYour order *#{order_number}* is on its way!\n\nThank you for your trust – {site_name}"
 msgstr ""
 
+msgid "📩 *New message* – {form_name}\n{site_name}\n\n{fields}\n\n🌐 {page_url}\n💬 {reply_link}"
+msgstr ""
+
 msgid "Hello {site_name} 👋\nI just placed order *#{order_number}*:\n\n{items}\n\n💰 Total: {total}\n📍 {address}\n👤 {full_name} – {phone}"
+msgstr ""
+
+#, php-format
+msgid "Reply on WhatsApp: %s"
 msgstr ""
 
 msgid "Store owner: no WhatsApp number configured."
@@ -86,9 +93,6 @@ msgstr ""
 msgid "WhatsApp notifications"
 msgstr ""
 
-msgid "WhatsApp (Commandly)"
-msgstr ""
-
 msgid "•••••••• saved (leave empty to keep)"
 msgstr ""
 
@@ -98,7 +102,7 @@ msgstr ""
 msgid "Commandly – WhatsApp order notifications"
 msgstr ""
 
-msgid "Sends every new order to WhatsApp, to the store owner and to the customer, and adds a WhatsApp button on the order received page."
+msgid "Get every WooCommerce order and every contact form message on WhatsApp, instantly."
 msgstr ""
 
 msgid "General"
@@ -149,6 +153,34 @@ msgstr ""
 msgid "\"Send my order on WhatsApp\" button on the order received page (no API needed)"
 msgstr ""
 
+msgid "WooCommerce is not active: order notifications are hidden. Contact form notifications work without it."
+msgstr ""
+
+msgid "Contact forms"
+msgstr ""
+
+msgid "Form notifications"
+msgstr ""
+
+msgid "Send every contact form submission to the owner on WhatsApp"
+msgstr ""
+
+#, php-format
+msgid "Detected on this site: %s."
+msgstr ""
+
+msgid "No supported form plugin detected yet. Supported: Contact Form 7, WPForms, Elementor Pro, Gravity Forms, Fluent Forms, Ninja Forms."
+msgstr ""
+
+msgid "Ignore these forms"
+msgstr ""
+
+msgid "Newsletter, Login"
+msgstr ""
+
+msgid "Form titles separated by commas."
+msgstr ""
+
 msgid "Automatic sending"
 msgstr ""
 
@@ -191,6 +223,12 @@ msgstr ""
 msgid "Optional. Leave empty to send the full text message below (works if the owner wrote to the store number in the last 24 hours)."
 msgstr ""
 
+msgid "Contact form template"
+msgstr ""
+
+msgid "Optional. Parameters: {{1}} form name, {{2}} fields on one line."
+msgstr ""
+
 msgid "Template language"
 msgstr ""
 
@@ -206,10 +244,16 @@ msgstr ""
 msgid "Messages"
 msgstr ""
 
-msgid "Placeholders:"
+msgid "Order placeholders:"
+msgstr ""
+
+msgid "Form placeholders:"
 msgstr ""
 
 msgid "WhatsApp formatting: *bold*, _italic_."
+msgstr ""
+
+msgid "Contact form message (owner)"
 msgstr ""
 
 msgid "Message to the store owner"
@@ -228,6 +272,12 @@ msgid "Save settings"
 msgstr ""
 
 msgid "Test"
+msgstr ""
+
+msgid "Sample contact form message"
+msgstr ""
+
+msgid "Order message"
 msgstr ""
 
 msgid "Order ID:"
@@ -264,6 +314,24 @@ msgstr ""
 msgid "Test with order #%1$s to +%2$s:"
 msgstr ""
 
+msgid "Contact form (test)"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Hello, I would like a quote."
+msgstr ""
+
 msgid "Confirm to customer"
 msgstr ""
 
@@ -292,14 +360,11 @@ msgstr ""
 msgid "Resend: Order actions > \"Send order on WhatsApp\"."
 msgstr ""
 
-msgid "Commandly requires WooCommerce to be installed and active."
-msgstr ""
-
 msgid "Settings"
 msgstr ""
 
-msgid "Send every WooCommerce order to WhatsApp: the store owner and the customer get a message instantly (WhatsApp Cloud API, CallMeBot or click-to-chat links)."
+msgid "Get every WooCommerce order and every contact form message on WhatsApp, instantly. Store owner and customers notified (WhatsApp Cloud API, CallMeBot or click-to-chat links). Works with Contact Form 7, WPForms, Elementor, Gravity Forms, Fluent Forms and Ninja Forms."
 msgstr ""
 
-msgid "Commandly – Instant Order Messages for WooCommerce"
+msgid "Commandly – Order & Contact Form Notifications"
 msgstr ""
