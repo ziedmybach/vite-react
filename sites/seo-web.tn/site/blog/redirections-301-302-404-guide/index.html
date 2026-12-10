@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fr-TN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Redirections 301, 302, 404 : le guide pratique SEO</title>
+<meta name="description" content="Redirection 301 ou 302, page 404 ou 410 : quand utiliser chacune, comment les mettre en place (.htaccess, WordPress) et éviter les chaînes de redirections.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://seo-web.tn/blog/redirections-301-302-404-guide/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Web">
+<meta property="og:title" content="Redirections 301, 302, 404 : le guide pratique SEO">
+<meta property="og:description" content="Redirection 301 ou 302, page 404 ou 410 : quand utiliser chacune, comment les mettre en place (.htaccess, WordPress) et éviter les chaînes de redirections.">
+<meta property="og:url" content="https://seo-web.tn/blog/redirections-301-302-404-guide/">
+<meta property="og:image" content="https://seo-web.tn/assets/img/og-seo-web.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO Web, consultant SEO en Tunisie">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Redirections 301, 302, 404 : le guide pratique SEO">
+<meta name="twitter:description" content="Redirection 301 ou 302, page 404 ou 410 : quand utiliser chacune, comment les mettre en place (.htaccess, WordPress) et éviter les chaînes de redirections.">
+<meta name="twitter:image" content="https://seo-web.tn/assets/img/og-seo-web.jpg">
+<meta property="article:published_time" content="2026-12-07T09:00:00+01:00">
+<meta property="article:modified_time" content="2026-12-07">
+<meta property="article:section" content="SEO">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v=mx8a196v">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness"],"@id":"https://seo-web.tn/#organisation","name":"SEO Web","url":"https://seo-web.tn/","email":"contact@seo-web.tn","telephone":"+21628565151","logo":"https://seo-web.tn/assets/img/logo-512.png","image":"https://seo-web.tn/assets/img/og-seo-web.jpg","description":"Consultant SEO en Tunisie : référencement naturel, audit SEO, Google Ads et création de sites web optimisés.","address":{"@type":"PostalAddress","addressLocality":"Tunis","addressCountry":"TN"},"areaServed":[{"@type":"Country","name":"Tunisie"},{"@type":"Country","name":"France"},{"@type":"Country","name":"Belgique"},{"@type":"Country","name":"Suisse"}],"priceRange":"$$","foundingDate":"2015","contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"contact@seo-web.tn","telephone":"+21628565151","availableLanguage":["fr","ar","en"]},"knowsAbout":["Référencement naturel","SEO technique","Audit SEO","Google Ads","SEO local","Core Web Vitals","Création de sites web"],"sameAs":["https://www.linkedin.com/company/seo-web"]},{"@type":"WebSite","@id":"https://seo-web.tn/#website","url":"https://seo-web.tn/","name":"SEO Web","inLanguage":"fr-TN","publisher":{"@id":"https://seo-web.tn/#organisation"}},{"@type":"WebPage","@id":"https://seo-web.tn/blog/redirections-301-302-404-guide/#page","url":"https://seo-web.tn/blog/redirections-301-302-404-guide/","name":"Redirections 301, 302, 404 : le guide pratique SEO","description":"Redirection 301 ou 302, page 404 ou 410 : quand utiliser chacune, comment les mettre en place (.htaccess, WordPress) et éviter les chaînes de redirections.","inLanguage":"fr-TN","isPartOf":{"@id":"https://seo-web.tn/#website"},"about":{"@id":"https://seo-web.tn/#organisation"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://seo-web.tn/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://seo-web.tn/blog/"},{"@type":"ListItem","position":3,"name":"Redirections 301, 302 et erreurs 404 : le guide pratique","item":"https://seo-web.tn/blog/redirections-301-302-404-guide/"}]},{"@type":"BlogPosting","@id":"https://seo-web.tn/blog/redirections-301-302-404-guide/#article","headline":"Redirections 301, 302 et erreurs 404 : le guide pratique","description":"Redirection 301 ou 302, page 404 ou 410 : quand utiliser chacune, comment les mettre en place (.htaccess, WordPress) et éviter les chaînes de redirections.","datePublished":"2026-12-07T09:00:00+01:00","dateModified":"2026-12-07T09:00:00+01:00","author":{"@id":"https://seo-web.tn/#organisation"},"publisher":{"@id":"https://seo-web.tn/#organisation"},"mainEntityOfPage":"https://seo-web.tn/blog/redirections-301-302-404-guide/","image":"https://seo-web.tn/assets/img/og-seo-web.jpg","inLanguage":"fr-TN","articleSection":"SEO","wordCount":426,"keywords":"redirection 301","citation":["https://developers.google.com/search/docs/crawling-indexing/301-redirects","https://support.google.com/webmasters/"]},{"@type":"FAQPage","@id":"https://seo-web.tn/blog/redirections-301-302-404-guide/#faq","mainEntity":[{"@type":"Question","name":"Une redirection 301 fait-elle perdre du référencement ?","acceptedAnswer":{"@type":"Answer","text":"Une 301 bien ciblée transmet l’essentiel des signaux. Les pertes viennent surtout de redirections vers des pages sans rapport ou de chaînes trop longues."}},{"@type":"Question","name":"Combien de temps garder une redirection 301 ?","acceptedAnswer":{"@type":"Answer","text":"Au moins un an, et idéalement indéfiniment pour les pages qui recevaient des liens externes."}}]}]}</script>
+</head>
+<body class="has-promo">
+
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="progress" aria-hidden="true"></div>
+<a class="promo-bar" href="/creation-site-web/#offre-3-jours"><span class="promo-dot" aria-hidden="true"></span><span class="promo-long">Offre express : votre site web professionnel en 3 jours, à un prix extraordinaire</span><span class="promo-short">Votre site en 3 jours · prix extraordinaire</span><span class="promo-cta">En profiter →</span></a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="SEO Web, retour à l’accueil"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1dcaf"/><stop offset=".5" stop-color="#d6b67c"/><stop offset="1" stop-color="#9a7840"/></linearGradient></defs><circle cx="20" cy="20" r="19" fill="none" stroke="url(#lg)" stroke-width="1.2"/><path d="M12 27l6-7 4 4 7-10" fill="none" stroke="url(#lg)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="14" r="2.2" fill="#d6b67c"/></svg><span>SEO Web<small>Consultant SEO · Tunisie</small></span></a>
+    <nav class="nav" aria-label="Navigation principale"><ul>
+      <li><a href="/referencement-naturel-tunisie/">Référencement</a></li><li><a href="/audit-seo-gratuit/">Audit gratuit</a></li><li><a href="/expert-google-ads/">Google Ads</a></li><li><a href="/creation-site-web/">Sites web</a></li><li><a href="/blog/" aria-current="page">Blog</a></li><li><a href="/contact/">Contact</a></li>
+    </ul></nav>
+    <a class="btn btn--gold header-cta" href="/contact/">Parlons de votre projet</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Menu mobile">
+  <ol><li><a href="/">Accueil</a></li><li><a href="/referencement-naturel-tunisie/">Référencement</a></li><li><a href="/audit-seo-gratuit/">Audit gratuit</a></li><li><a href="/expert-google-ads/">Google Ads</a></li><li><a href="/creation-site-web/">Sites web</a></li><li><a href="/blog/">Blog</a></li><li><a href="/plugin-whatsapp-woocommerce/">Plugin WhatsApp</a></li><li><a href="/contact/">Contact</a></li><li><a href="/espace/">Espace client</a></li></ol>
+  <div class="mnav-foot"><a href="mailto:contact@seo-web.tn">contact@seo-web.tn</a><a href="tel:+21628565151">+216 28 565 151</a></div>
+</nav>
+<main id="contenu">
+
+
+<section class="hero page-hero">
+  <div class="hero-bg" aria-hidden="true"><div class="orb orb--a"></div><div class="grid"></div></div>
+  <div class="wrap">
+    <nav aria-label="Fil d’Ariane"><ol class="crumbs"><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Redirections 301, 302 et erreurs 404 : le guide pratique</li></ol></nav>
+    
+    <p class="eyebrow" data-hero style="--i:0">SEO · 3 min de lecture</p>
+    <h1><span class="line"><span style="--i:0">Redirections 301, 302 et erreurs 404 : le guide pratique</span></span></h1>
+    <p class="lead" data-hero style="--i:1">Changer une adresse sans perdre son référencement : quelle redirection choisir et comment la mettre en place.</p>
+    
+    <div class="meta-line" data-hero style="--i:2"><span>Par SEO Web</span><span>Publié le <time datetime="2026-12-07">7 décembre 2026</time></span></div>
+    
+  </div>
+</section>
+<section class="section" style="padding-top:0"><div class="wrap layout-aside">
+  <div>
+    <figure class="article-cover"><div class="media-frame" data-reveal><picture class="photo "><source type="image/webp" srcset="/assets/photos/strategie-480.webp 480w, /assets/photos/strategie-960.webp 960w, /assets/photos/strategie-1600.webp 1600w, /assets/photos/strategie-2000.webp 2000w" sizes="(min-width: 1080px) 60vw, 100vw"><img src="/assets/photos/strategie.jpg" alt="Planification d’une stratégie avec des notes au mur" width="1200" height="800" loading="lazy" decoding="async"></picture></div></figure>
+    <article class="prose" data-reveal>
+<p>Chaque fois qu’une page change d’adresse, disparaît ou fusionne avec une autre, il faut indiquer à Google et aux visiteurs où aller. Mal gérée, cette étape fait perdre des positions et des liens accumulés pendant des années.</p>
+<h2>Les codes à connaître</h2>
+<table><thead><tr><th>Code</th><th>Signification</th><th>Quand l’utiliser</th></tr></thead><tbody>
+<tr><td><strong>301</strong></td><td>Déplacement permanent</td><td>Changement d’URL, fusion de pages, passage en HTTPS, changement de domaine</td></tr>
+<tr><td><strong>302 / 307</strong></td><td>Déplacement temporaire</td><td>Maintenance, promotion temporaire, test</td></tr>
+<tr><td><strong>404</strong></td><td>Page introuvable</td><td>Page supprimée sans équivalent</td></tr>
+<tr><td><strong>410</strong></td><td>Page supprimée définitivement</td><td>Contenu retiré volontairement, sans remplacement</td></tr>
+</tbody></table>
+<h2>La 301, l’outil de base</h2>
+<p>Une redirection 301 transfère l’essentiel des signaux de l’ancienne page vers la nouvelle. Règle d’or : <strong>rediriger vers la page la plus proche en contenu</strong>, pas systématiquement vers l’accueil. Une redirection massive vers l’accueil est souvent traitée par Google comme une erreur 404.</p>
+<h2>Mettre en place une 301</h2>
+<h3>Sur un hébergement Apache (OVH par exemple), dans .htaccess</h3>
+<pre><code>RewriteEngine On
+RewriteRule ^ancienne-page/?$ https://exemple.tn/nouvelle-page/ [R=301,L]</code></pre>
+<h3>Sur WordPress</h3>
+<p>Les extensions SEO courantes proposent un gestionnaire de redirections : ancienne adresse, nouvelle adresse, type 301.</p>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Les chaînes</strong> : A → B → C. Redirigez directement A vers C.</li>
+<li><strong>Les boucles</strong> : A → B → A, la page ne s’affiche plus.</li>
+<li><strong>Les 302 qui restent</strong> des années : utilisez une 301 pour un changement définitif.</li>
+<li><strong>Les liens internes vers des pages redirigées</strong> : mettez-les à jour vers l’adresse finale.</li>
+<li><strong>Les soft 404</strong> : une page « introuvable » qui renvoie un code 200.</li>
+</ul>
+<h2>Les 404 ne sont pas un drame</h2>
+<p>Avoir quelques pages 404 est normal. Ce qui compte : que les pages importantes, qui ont du trafic ou des liens, soient redirigées. Prévoyez une page 404 utile, avec un lien vers l’accueil, vos services et une recherche.</p>
+<h2>Vérifier vos redirections</h2>
+<ul>
+<li>Search Console, rapport « Pages » : « Page avec redirection » et « Introuvable (404) » ;</li>
+<li>tester une adresse dans un outil de vérification d’en-têtes HTTP ;</li>
+<li>contrôler qu’aucune redirection ne fait apparaître de port ou de protocole incorrect dans l’URL finale.</li>
+</ul>
+<p>Les redirections sont au cœur de toute refonte : voir notre accompagnement de <a href="/creation-site-web/">refonte de site sans perte de référencement</a>. Notre <a href="/audit-seo-gratuit/">audit SEO gratuit</a> détecte les chaînes de redirections et les « soft 404 ».</p><h2>Questions fréquentes</h2><div class="faq faq--inline"><details><summary>Une redirection 301 fait-elle perdre du référencement ?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Une 301 bien ciblée transmet l’essentiel des signaux. Les pertes viennent surtout de redirections vers des pages sans rapport ou de chaînes trop longues.</p></div></div></details><details><summary>Combien de temps garder une redirection 301 ?<i aria-hidden="true"></i></summary><div class="ans"><div><p>Au moins un an, et idéalement indéfiniment pour les pages qui recevaient des liens externes.</p></div></div></details></div><div class="sources"><h2>Sources</h2><ul><li><a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" rel="noopener" target="_blank">Google Search Central : redirections et recherche Google</a></li><li><a href="https://support.google.com/webmasters/" rel="noopener" target="_blank">Aide Google Search Console</a></li></ul></div></article>
+    
+<aside class="author-box" data-reveal>
+  <div class="author-mark">SW</div>
+  <div><p class="eyebrow" style="margin-bottom:10px">Rédigé par</p>
+  <h3>SEO Web, consultant SEO en Tunisie</h3>
+  <p>Plus de dix ans d’expérience en référencement naturel, Google Ads et création de sites pour des entreprises en Tunisie et en Europe. Chaque article s’appuie sur des projets réels et des sources vérifiées.</p>
+  <a class="link-arrow" href="/a-propos/">Parcours et méthode <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</aside>
+  </div>
+  <aside class="aside-sticky"><div class="aside-card" data-reveal>
+    <p class="eyebrow" style="margin-bottom:18px">Besoin d’aide ?</p><h3>Un regard d’expert sur votre site</h3><p>Pré-audit SEO ou audit de compte Google Ads offert, sous 48 h.</p>
+    <a class="btn btn--gold" href="/contact/" style="width:100%;justify-content:center">Demander mon audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <ul><li><a href="/blog/title-meta-description-qui-font-cliquer/">→ Balise title et meta description : comment écrire pour faire cliquer</a></li><li><a href="/blog/obtenir-plus-avis-google/">→ Comment obtenir plus d’avis Google (sans enfreindre les règles)</a></li><li><a href="/blog/mots-cles-recherche-tunisie/">→ Recherche de mots-clés en Tunisie : français, arabe ou derja ?</a></li><li><a href="/blog/prix-seo-tunisie/">→ Combien coûte le référencement naturel en Tunisie ?</a></li></ul>
+  </div></aside>
+</div></section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="cta-band" data-reveal="scale">
+      <p class="eyebrow">Audit offert</p>
+      <h2>Prêt à passer <em>devant</em> vos concurrents&nbsp;?</h2>
+      <p class="lead">Commencez par un audit SEO offert : un diagnostic clair, des priorités chiffrées, sans engagement.</p>
+      <div class="btn-row"><a class="btn btn--gold" href="/contact/">Recevoir mon audit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn--ghost" href="https://wa.me/21653911385" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg> WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1dcaf"/><stop offset=".5" stop-color="#d6b67c"/><stop offset="1" stop-color="#9a7840"/></linearGradient></defs><circle cx="20" cy="20" r="19" fill="none" stroke="url(#lg)" stroke-width="1.2"/><path d="M12 27l6-7 4 4 7-10" fill="none" stroke="url(#lg)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="14" r="2.2" fill="#d6b67c"/></svg><span>SEO Web<small>Consultant SEO · Tunisie</small></span></a>
+        <p>Consultant SEO en Tunisie : référencement naturel, audit technique, Google Ads et sites web rapides, pour les entreprises qui veulent des clients, pas seulement du trafic.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/company/seo-web" rel="noopener" target="_blank" aria-label="SEO Web sur LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.1a4.2 4.2 0 013.8-2c4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+          <a href="https://wa.me/21653911385" rel="noopener" target="_blank" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
+        </div>
+      </div>
+      <div><h2>Expertises</h2><ul>
+        <li><a href="/referencement-naturel-tunisie/">Référencement naturel</a></li>
+        <li><a href="/audit-seo-gratuit/">Audit SEO gratuit</a></li>
+        <li><a href="/audit-seo-tunisie/">Audit SEO complet</a></li>
+        <li><a href="/expert-google-ads/">Google Ads</a></li>
+        <li><a href="/creation-site-web/">Création de site web</a></li>
+        <li><a href="/marketing-digital-tunisie/">Marketing digital</a></li>
+        <li><a href="/consultant-seo-france/">SEO France &amp; Europe</a></li>
+      </ul></div>
+      <div><h2>Ressources</h2><ul>
+        <li><a href="/a-propos/">À propos</a></li>
+        <li><a href="/portfolio/">Réalisations</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/faq/">Questions fréquentes</a></li>
+      <li><a href="/plugin-whatsapp-woocommerce/">Plugin WhatsApp WooCommerce</a></li>
+</ul></div>
+      <div><h2>Contact</h2><ul>
+        <li><a href="mailto:contact@seo-web.tn">contact@seo-web.tn</a></li>
+        <li><a href="tel:+21628565151">+216 28 565 151</a></li>
+        <li><a href="https://wa.me/21653911385" rel="noopener" target="_blank">WhatsApp</a></li>
+        <li><a href="/contact/">Formulaire de contact</a></li>
+        <li><a href="/espace/" rel="nofollow">Espace client</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-links"><span>Secteurs :</span> <a href="/seo-medecins-cliniques-tunisie/">Médecins &amp; cliniques</a> · <a href="/seo-restaurants-hotels-tunisie/">Restaurants &amp; hôtels</a> · <a href="/seo-immobilier-tunisie/">Immobilier</a> · <a href="/seo-avocats-experts-comptables/">Avocats &amp; experts-comptables</a> · <a href="/referencement-site-ecommerce-tunisie/">E-commerce</a><br><span>Villes :</span> <a href="/seo/tunis/">Tunis</a> · <a href="/seo/sousse/">Sousse</a> · <a href="/seo/sfax/">Sfax</a> · <a href="/seo/nabeul/">Nabeul &amp; Hammamet</a></div>
+    <div class="wordmark" aria-hidden="true">SEO Web</div>
+    <div class="foot-bottom">
+      <span>© 2026 SEO Web · Consultant SEO en Tunisie</span>
+      <span><a href="/mentions-legales/">Mentions légales</a> · <a href="/politique-confidentialite/">Confidentialité</a></span>
+    </div>
+  </div>
+</footer>
+<nav class="mbar" aria-label="Actions rapides"><a href="tel:+21628565151"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" stroke-linejoin="round"/></svg> Appeler</a><a href="https://wa.me/21653911385" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg> WhatsApp</a><a class="go" href="/contact/">Audit offert <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav>
+<a class="wa" href="https://wa.me/21653911385?text=Bonjour%2C%20je%20souhaite%20parler%20de%20mon%20projet%20SEO." rel="noopener" target="_blank" aria-label="Discuter sur WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
+<script src="/assets/js/main.js?v=mx8a196v" defer></script>
+</body>
+</html>

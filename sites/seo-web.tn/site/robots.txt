@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /contact.php
+Disallow: /merci/
+Disallow: /espace/
+
+Sitemap: https://seo-web.tn/sitemap.xml
